@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matriz TH 360° - Dashboard IA Avanzado</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans min-h-screen">
+
+    <!-- Header Profesional -->
+    <header class="border-b border-slate-800 bg-slate-950 p-5 shadow-xl sticky top-0 z-50">
+        <div class="container mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-3">
+                <span class="text-3xl">⚙️</span>
+                <div>
+                    <h1 class="text-xl font-bold text-indigo-400 tracking-wide">Matriz Digital de Diagnóstico de Talento Humano</h1>
+                    <p class="text-xs text-slate-400">Auditoría Normativa, Digitalización y Procesos 360°</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-3">
+                <span class="animate-pulse flex h-3 w-3 rounded-full bg-emerald-400"></span>
+                <span class="bg-slate-800 border border-slate-700 px-4 py-1.5 rounded-full text-xs font-semibold text-slate-300">Agente de IA Consultor Vinculado</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenedor Principal -->
+    <main class="container mx-auto p-4 lg:p-6 grid grid-cols-1 xl:grid-cols-12 gap-6">
+        
+        <!-- SECCIÓN 1: FORMULARIO DE EVALUACIÓN AVANZADO -->
+        <section class="bg-slate-950 p-5 rounded-2xl border border-slate-800 xl:col-span-4 h-[750px] flex flex-col justify-between">
+            <div>
+                <h2 class="text-lg font-bold mb-4 text-indigo-400 flex items-center gap-2 border-b border-slate-800 pb-2">
+                    <span>📋</span> Diagnóstico por Dimensiones
+                </h2>
+                
+                <div class="space-y-4 overflow-y-auto pr-1 h-[580px]" id="formContainer">
+                    <!-- Iteración de los 7 procesos principales -->
+                    <div class="bg-slate-900/60 p-4 rounded-xl border border-slate-800/80 space-y-3">
+                        <h3 class="font-semibold text-sm text-slate-200 flex items-center gap-2">🟢 1. Atracción y Selección</h3>
+                        <div>
+                            <label class="block text-xs text-slate-400 mb-1">Nivel Operativo y Digitalización</label>
+                            <select id="p1" class="w-full text-xs p-2 bg-slate-950 border border-slate-800 rounded-lg focus:border-indigo-500 outline-none text-slate-300">
+                                <option value="1">Crítico (Manual, reactivo, sin perfiles claros)</option>
+                                <option value="3" selected>Aceptable (Formatos básicos en Excel)</option>
+                                <option value="5">Optimizado (Automatizado con ATS y KPIs)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-900/60 p-4 rounded-xl border border-slate-800/80 space-y-3">
+                        <h3 class="font-semibold text-sm text-slate-200 flex items-center gap-2">🟢 2. Contratación e Inducción</h3>
+                        <div>
+                            <label class="block text-xs text-slate-400 mb-1">Estandarización y Tiempos de Ley</label>
+                            <select id="p2" class="w-full text-xs p-2 bg-slate-950 border border-slate-800 rounded-lg focus:border-indigo-500 outline-none text-slate-300">
+                                <option value="1">Crítico (Retrasos en afiliaciones, inducción informal)</option>
+                                <option value="3" selected>Aceptable (Cumple tiempos de ley, formatos estándar)</option>
+                                <option value="5">Optimizado (Onboarding digital automatizado)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-900/60 p-4 rounded-xl border border-slate-800/80 space-y-3">
+                        <h3 class="font-semibold text-sm text-slate-200 flex items-center gap-2">🟢 3. Teletrabajo y Modalidades</h3>
+                        <div>
+                            <label class="block text-xs text-slate-400 mb-1">Cumplimiento Normativo (Ley 2088 / Normas CO)</label>
+                            <select id="p3" class="w-full text-xs p-2 bg-slate-950 border border-slate-800 rounded-lg focus:border-indigo-500 outline-none text-slate-300">
+                                <option value="1" selected>Crítico (Sin políticas internas ni reportes ARL)</option>
+                                <option value="3">Aceptable (Contratos con otrosí, falta seguimiento)</option>
+                                <option value="5">Optimizado (Esquema híbrido regulado al 100%)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-900/60 p-4 rounded-xl border border-slate-800/80 space-y-3">
+                        <h3 class="font-semibold text-sm text-slate-200 flex items-center gap-2">🟢 4. Desarrollo y Formación</h3>
+                        <div>
+                            <label class="block text-xs text-slate-400 mb-1">Estrategia y Capacitación</label>
+                            <select id="p4" class="w-full text-xs p-2 bg-slate-950 border border-slate-800 rounded-lg focus:border-indigo-500 outline-none text-slate-300">
+                                <option value="1">Crítico (Sin plan anual estructurado)</option>
+                                <option value="3" selected>Aceptable (Capacitaciones eventuales sin métricas)</option>
+                                <option value="5">Optimizado (LMS integrado y gamificación)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-900/60 p-4 rounded-xl border border-slate-800/80 space-y-3">
+                        <h3 class="font-semibold text-sm text-slate-200 flex items-center gap-2">🟢 5. Compensación y Nómina</h3>
+                        <div>
+                            <label class="block text-xs text-slate-400 mb-1">Equidad y Procesamiento</label>
+                            <select id="p5" class="w-full text-xs p-2 bg-slate-950 border border-slate-800 rounded-lg focus:border-indigo-500 outline-none text-slate-300">
+                                <option value="1">Crítico (Errores frecuentes, reprocesos manuales)</option>
+                                <option value="3" selected>Aceptable (Estructura fija tradicional)</option>
+                                <option value="5">Optimizado (Software en la nube y salario emocional)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-900/60 p-4 rounded-xl border border-slate-800/80 space-y-3">
+                        <h3 class="font-semibold text-sm text-slate-200 flex items-center gap-2">🟢 6. Seguridad y Salud (SG-SST)</h3>
+                        <div>
+                            <label class="block text-xs text-slate-400 mb-1">Estándares Mínimos y Comités</label>
+                            <select id="p6" class="w-full text-xs p-2 bg-slate-950 border border-slate-800 rounded-lg focus:border-indigo-500 outline-none text-slate-300">
+                                <option value="1">Crítico (Falta medición de riesgo psicosocial)</option>
+                                <option value="3" selected>Aceptable (Comités activos, documentación al día)</option>
+                                <option value="5">Optimizado (Cultura preventiva con KPIs integrados)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-900/60 p-4 rounded-xl border border-slate-800/80 space-y-3">
+                        <h3 class="font-semibold text-sm text-slate-200 flex items-center gap-2">🟢 7. Desvinculación y Retención</h3>
+                        <div>
+                            <label class="block text-xs text-slate-400 mb-1">Control de Rotación y Cierre</label>
+                            <select id="p7" class="w-full text-xs p-2 bg-slate-950 border border-slate-800 rounded-lg focus:border-indigo-500 outline-none text-slate-300">
+                                <option value="1">Crítico (Rotación alta sin entrevistas de retiro)</option>
+                                <option value="3" selected>Aceptable (Liquidaciones a tiempo, control básico)</option>
+                                <option value="5">Optimizado (Estrategias predictivas de retención)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button type="button" onclick="calcularYActualizar()" class="w-full mt-2 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2.5 rounded-xl transition duration-200 text-sm cursor-pointer shadow-lg shadow-indigo-950">
+                🔄 Recalcular Diagnóstico 360°
+            </button>
+        </section>
+
+        <!-- SECCIÓN 2: VISUALIZACIÓN GRÁFICA MULTIPLE -->
+        <section class="xl:col-span-4 flex flex-col gap-6 h-[750px]">
+            <!-- Gráfica 1: Radar 360° -->
+            <div class="bg-slate-950 p-5 rounded-2xl border border-slate-800 flex-1 flex flex-col justify-between">
+                <h2 class="text-base font-bold text-indigo-400 border-b border-slate-800 pb-2 mb-2 flex items-center gap-2">
+                    <span>🕸️</span> Madurez por Proceso
+                </h2>
+                <div class="relative w-full max-w-[240px] mx-auto flex items-center justify-center flex-1">
+                    <canvas id="chartRadar"></canvas>
+                </div>
+                <div id="badgeEstado" class="mt-2 text-center py-2 rounded-xl text-xs font-bold tracking-wide">
+                    <!-- Dinámico -->
+                </div>
+            </div>
+
+            <!-- Gráfica 2: Distribución de Atributos Críticos -->
+            <div class="bg-slate-950 p-5 rounded-2xl border border-slate-800 flex-1 flex flex-col justify-between">
+                <h2 class="text-base font-bold text-indigo-400 border-b border-slate-800 pb-2 mb-2 flex items-center gap-2">
+                    <span>📊</span> Análisis de Variables Clave
+                </h2>
+                <div class="relative w-full flex-1 flex items-center justify-center">
+                    <canvas id="chartBarras"></canvas>
+                </div>
+                <p class="text-[10px] text-slate-500 text-center mt-2">Muestra el desglose consolidado de la salud del ecosistema organizativo.</p>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: CONSULTORÍA CON AGENTE DE IA (CON RAG) -->
+        <section class="bg-slate-950 p-5 rounded-2xl border border-slate-800 xl:col-span-4 h-[750px] flex flex-col justify-between">
+            <div class="flex flex-col h-full justify-between">
+                <h2 class="text-lg font-bold text-indigo-400 border-b border-slate-800 pb-2 flex items-center gap-2">
+                    <span>🤖</span> Agente Auditor IA
+                </h2>
+                
+                <!-- Ventana de Mensajes -->
+                <div id="boxMensajes" class="flex-1 overflow-y-auto space-y-3 my-4 pr-1 text-xs scrollbar-thin">
+                    <div class="bg-indigo-950/50 border border-indigo-900 text-indigo-200 p-3 rounded-xl rounded-tl-none leading-relaxed">
+                        Saludos. He cargado la arquitectura de datos con los 7 procesos misionales de Talento Humano. Al actualizar los parámetros del gráfico o hacerme una consulta, generaré auditorías cruzadas alineadas al marco laboral legal de Colombia. ¿En qué frente deseas profundizar?
+                    </div>
+                </div>
+
+                <!-- Entrada de Texto -->
+                <div class="flex gap-2 border-t border-slate-800 pt-4">
+                    <input type="text" id="inputPregunta" placeholder="Ej: Genera un plan de mejora para el Teletrabajo..." class="flex-1 p-3 text-xs bg-slate-900 border border-slate-800 rounded-xl outline-none focus:border-indigo-500 text-slate-100 placeholder-slate-500">
+                    <button onclick="enviarMensajeAgente()" class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-xl text-xs font-semibold transition cursor-pointer">Enviar</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        // CONFIGURACIÓN DE TU LLAVE DE GOOGLE AI STUDIO
+        const GEMINI_API_KEY = 'AQ.Ab8RN6IeqVSgeN9u2jzIEZvTtw802GPF3YbEU9rw_v6oDeUnBw';
+
+        let radarChart, barrasChart;
+
+        window.onload = function() {
+            // Inicialización con valores por defecto [Selección, Contratación, Teletrabajo, Desarrollo, Compensación, SST, Desvinculación]
+            ejecutarCuadrosGraficos([3, 3, 1, 3, 3, 3, 3]);
+        };
+
+        function ejecutarCuadrosGraficos(valores) {
+            const ctxRadar = document.getElementById('chartRadar').getContext('2d');
+            const ctxBarras = document.getElementById('chartBarras').getContext('2d');
+
+            // Destruir instancias previas para refrescar limpia la pantalla
+            if (radarChart) radarChart.destroy();
+            if (barrasChart) barrasChart.destroy();
+
+            // 1. Gráfico Radar (Ecosistema 360)
+            radarChart = new Chart(ctxRadar, {
+                type: 'radar',
+                data: {
+                    labels: ['Selección', 'Contratación', 'Teletrabajo', 'Desarrollo', 'Compensación', 'SG-SST', 'Retención'],
+                    datasets: [{
+                        label: 'Madurez del Proceso',
+                        data: valores,
+                        backgroundColor: 'rgba(99, 102, 241, 0.15)',
+                        borderColor: 'rgb(129, 140, 248)',
+                        pointBackgroundColor: 'rgb(99, 102, 241)',
+                        borderWidth: 2
+                    }]
+                },
+                options: {
+                    scales: {
+                        r: {
+                            min: 0, max: 5, ticks: { stepSize: 1, display: false },
+                            grid: { color: '#334155' }, angleLines: { color: '#334155' },
+                            pointLabels: { color: '#94a3b8', font: { size: 9 } }
+                        }
+                    },
+                    plugins: { legend: { display: false } }
+                }
+            });
+
+            // 2. Gráfico de Barras - Modelado de Atributos Derivados
+            // Simulamos cómo impactan las variables de control en base a los datos cargados
+            const legal = (valores[2] + valores[5] + valores[1]) / 3; // Enfoque normativo
+            const digital = (valores[0] + valores[3] + valores[4]) / 3; // Enfoque tecnológico
+            const doc = (valores[1] + valores[5] + valores[6]) / 3; // Procesos documentados
+            const efic = (valores[0] + valores[2] + valores[4]) / 3; // Rendimiento operativo
+
+            barrasChart = new Chart(ctxBarras, {
+                type: 'bar',
+                data: {
+                    labels: ['Cumplimiento Legal', 'Digitalización', 'Documentación', 'Eficiencia'],
+                    datasets: [{
+                        data: [legal, digital, doc, efic],
+                        backgroundColor: [
+                            'rgba(239, 68, 68, 0.7)',  // Legal
+                            'rgba(59, 130, 246, 0.7)', // Digital
+                            'rgba(234, 179, 8, 0.7)',  // Documentación
+                            'rgba(16, 185, 129, 0.7)'  // Eficiencia
+                        ],
+                        borderWidth: 0,
+                        borderRadius: 6
+                    }]
+                },
+                options: {
+                    scales: {
+                        y: { min: 0, max: 5, grid: { color: '#1e293b' }, ticks: { color: '#64748b', font: { size: 9 } } },
+                        x: { grid: { display: false }, ticks: { color: '#94a3b8', font: { size: 9 } } }
+                    },
+                    plugins: { legend: { display: false } }
+                }
+            });
+
+            // Semáforo dinámico general
+            const promedioGral = valores.reduce((a, b) => a + b, 0) / valores.length;
+            const badge = document.getElementById('badgeEstado');
+            if (promedioGral < 2.2) {
+                badge.className = "mt-2 text-center py-2 rounded-xl text-xs font-bold tracking-wide bg-red-950/50 text-red-400 border border-red-900";
+                badge.innerText = `🔴 ESTADO CRÍTICO GENERAL (${promedioGral.toFixed(1)} / 5.0)`;
+            } else if (promedioGral <= 3.8) {
+                badge.className = "mt-2 text-center py-2 rounded-xl text-xs font-bold tracking-wide bg-yellow-950/50 text-yellow-400 border border-yellow-900";
+                badge.innerText = `🟡 ESTADO REACTIVO TÁCTICO (${promedioGral.toFixed(1)} / 5.0)`;
+            } else {
+                badge.className = "mt-2 text-center py-2 rounded-xl text-xs font-bold tracking-wide bg-emerald-950/50 text-emerald-400 border border-emerald-900";
+                badge.innerText = `🟢 ESTADO OPTIMIZADO ESTRATÉGICO (${promedioGral.toFixed(1)} / 5.0)`;
+            }
+        }
+
+        function calcularYActualizar() {
+            const nuevosValores = [
+                parseInt(document.getElementById('p1').value),
+                parseInt(document.getElementById('p2').value),
+                parseInt(document.getElementById('p3').value),
+                parseInt(document.getElementById('p4').value),
+                parseInt(document.getElementById('p5').value),
+                parseInt(document.getElementById('p6').value),
+                parseInt(document.getElementById('p7').value)
+            ];
+            ejecutarCuadrosGraficos(nuevosValores);
+
+            const box = document.getElementById('boxMensajes');
+            box.innerHTML += `<div class="bg-slate-900 text-slate-500 p-2 rounded-lg text-[10px] text-center italic border border-slate-800">Métricas actualizadas. El Agente de IA reajustó la base diagnóstica.</div>`;
+            box.scrollTop = box.scrollHeight;
+        }
+
+        async function enviarMensajeAgente() {
+            const input = document.getElementById('inputPregunta');
+            const pregunta = input.value.trim();
+            if (!pregunta) return;
+
+            const box = document.getElementById('boxMensajes');
+            box.innerHTML += `<div class="bg-indigo-600 text-white p-3 rounded-xl rounded-tr-none self-end ml-6 leading-relaxed">${pregunta}</div>`;
+            input.value = '';
+            box.scrollTop = box.scrollHeight;
+
+            // Recopilación de las 7 dimensiones con sus variables mapeadas en tiempo real
+            const variablesContexto = {
+                seleccion: document.getElementById('p1').value,
+                contratacion: document.getElementById('p2').value,
+                teletrabajo: document.getElementById('p3').value,
+                desarrollo: document.getElementById('p4').value,
+                compensacion: document.getElementById('p5').value,
+                sst: document.getElementById('p6').value,
+                retencion: document.getElementById('p7').value
+            };
+
+            const promptEstrategico = `Actúa como un Consultor Máster de Talento Humano y Auditor de Procesos Organizacionales en Colombia. 
+            Analiza el siguiente mapa de madurez extraído del dashboard digital (Escala 1 a 5):
+            - Atracción y Selección: ${variablesContexto.seleccion}/5
+            - Contratación e Inducción: ${variablesContexto.contratacion}/5
+            - Teletrabajo y Modelos Híbridos (Ley 2088 de 2021): ${variablesContexto.teletrabajo}/5
+            - Desarrollo y Formación Continua: ${variablesContexto.desarrollo}/5
+            - Compensación y Estructura de Nómina: ${variablesContexto.compensacion}/5
+            - Gestión de la Seguridad y Salud (SG-SST): ${variablesContexto.sst}/5
+            - Retención y Flujos de Desvinculación: ${variablesContexto.retencion}/5
+
+            Petición del usuario: "${pregunta}". 
+            Instrucciones de respuesta: Da una solución profesional, corporativa y sumamente estructurada. Si el usuario pregunta por procesos críticos (puntuados con 1 o 3), cita la importancia legal y operativa en Colombia y ofrece pasos prácticos de mejora. Usa viñetas para la scannability de la respuesta.`;
+
+            try {
+                const response = await fetch(`https://generativelanguage.googleapis.com/v1/models/gemini-1.5-flash:generateContent?key=${GEMINI_API_KEY}`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        contents: [{ parts: [{ text: promptEstrategico }] }]
+                    })
+                });
+
+                const data = await response.json();
+                let textoIA = data.candidates[0].content.parts[0].text;
+
+                // Formateo rápido de Markdown a HTML plano para la interfaz
+                textoIA = textoIA.replace(/\n/g, '<br>').replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>').replace(/\*(.*?)/g, '• $1');
+
+                box.innerHTML += `<div class="bg-slate-900 border border-slate-800 text-slate-200 p-3 rounded-xl rounded-tl-none mr-6 leading-relaxed">${textoIA}</div>`;
+            } catch (error) {
+                box.innerHTML += `<div class="bg-red-950/40 border border-red-900/50 text-red-400 p-3 rounded-xl text-[11px]">Error en el enlace con el Agente de IA. Asegúrate de haber ingresado una clave válida en la constante 'GEMINI_API_KEY'.</div>`;
+            }
+            box.scrollTop = box.scrollHeight;
+        }
+    </script>
+</body>
+</html>
